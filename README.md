@@ -19,11 +19,10 @@
 
 <img width="100%" src="./assets/divider.svg" />
 
-### Tech Stack
+### Currently Learning
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,py,js,php,nextjs,react,laravel,nodejs,tailwind&theme=dark&perline=10" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,docker,git,vercel,vscode&theme=dark&perline=8" />
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" />
 </div>
 
 <img width="100%" src="./assets/divider.svg" />
